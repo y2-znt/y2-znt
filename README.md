@@ -6,7 +6,7 @@
 
 [<img align="left" width="390" alt="🦇" src="https://raw.githubusercontent.com/y2-znt/metrics/master/metrics.classic.svg">](#)
 
-[<img align="right" width="390" alt="🦇" src="https://raw.githubusercontent.com/y2-znt/metrics/master/metrics.plugin.wakatime.svg">](#)
+[<img align="right" width="390" alt="Promethee" src="https://raw.githubusercontent.com/y2-znt/metrics/master/metrics.plugin.promethee.svg">](https://www.promethee.io/y2_znt)
 
 [<img align="right" width="390" alt="🦇" src="https://github-readme-stats.vercel.app/api?username=y2-znt&hide_border=true&show_icons=true&theme=tokyonight&bg_color=FF000000&text_color=777777">](#)
 
